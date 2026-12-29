@@ -164,6 +164,8 @@ Descript - https://www.descript.com Descript is the best AI tool for turning you
 
 Fliki - https://fliki.ai/ Fliki turns blog posts into captivating videos with voiceover and visuals.
 
+LobbyClip - https://www.lobbyclip.com/ LobbyClip creates duo clips from two photos; video generation is paid with a conditional one-time trial, while photo-layout PNG downloads are free.
+
 Munch - https://www.getmunch.com/ Munch utilizes advanced generative AI to extract engaging and impactful clips from long-form videos.
 
 Pictory - https://pictory.ai/ Pictory transforms long-form text content into branded videos effortlessly.
